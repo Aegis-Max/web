@@ -1,0 +1,16 @@
+{
+  "name": "LinguaFlow 国际语言中心",
+  "short_name": "LinguaFlow",
+  "description": "高端外语学习、水平测评与课程规划。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf5",
+  "theme_color": "#087f7b",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

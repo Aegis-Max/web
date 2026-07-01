@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>预约测评 | LinguaFlow 国际语言中心</title>
+    <meta
+      name="description"
+      content="预约 LinguaFlow 免费外语水平测评与试听咨询，获取适合成人、青少、留学考试或小语种学习的课程建议。"
+    />
+    <meta name="theme-color" content="#087f7b" />
+    <link rel="canonical" href="https://www.linguaflow.edu.cn/contact.html" />
+    <meta property="og:title" content="预约测评 | LinguaFlow 国际语言中心" />
+    <meta property="og:description" content="提交学习目标，获得课程路径建议与试听安排。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.linguaflow.edu.cn/contact.html" />
+    <meta property="og:image" content="https://www.linguaflow.edu.cn/assets/og-cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="icons.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="contact">
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="index.html" aria-label="LinguaFlow 首页"><span class="brand-mark"><i data-lucide="languages"></i></span><span><strong>LinguaFlow</strong><small>国际语言中心</small></span></a>
+      <button class="menu-button" id="menuButton" type="button" aria-label="打开导航" aria-expanded="false"><i data-lucide="menu"></i></button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程体系</a><a href="teachers.html">教学团队</a><a href="news.html">学习指南</a><a class="is-active" href="contact.html">预约测评</a></nav>
+      <a class="header-cta" href="#trial"><i data-lucide="calendar-check"></i><span>预约测评</span></a>
+    </header>
+
+    <main>
+      <section class="page-hero contact-hero">
+        <div><p class="eyebrow">Free assessment</p><h1>预约测评与试听</h1><p>提交学习目标后，课程顾问会根据你的基础、目标、年龄和时间推荐合适课程路径。</p></div>
+      </section>
+
+      <section class="trial-section" id="trial">
+        <div class="trial-copy">
+          <p class="eyebrow">Contact</p>
+          <h2>免费测评申请</h2>
+          <p>表单支持 Netlify Forms 收集线索。正式上线后，团队可在平台后台查看预约信息并安排顾问回访。</p>
+          <div class="contact-list">
+            <span><i data-lucide="phone"></i> 400-820-2026</span>
+            <span><i data-lucide="map-pin"></i> 上海 · 北京 · 在线课堂</span>
+            <span><i data-lucide="mail"></i> hello@linguaflow.edu</span>
+          </div>
+        </div>
+        <form class="trial-form" name="trial" method="post" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="trial" />
+          <input type="hidden" name="source_page" value="contact" />
+          <p class="hidden-field"><label>请勿填写 <input name="bot-field" autocomplete="off" /></label></p>
+          <label><span>姓名</span><input name="name" type="text" autocomplete="name" placeholder="请输入姓名" /></label>
+          <label><span>联系电话</span><input name="phone" type="tel" autocomplete="tel" placeholder="请输入手机号" /></label>
+          <label><span>感兴趣课程</span><select name="course"><option>成人英语口语</option><option>青少外语启蒙</option><option>留学与考试</option><option>小语种精品课</option><option>企业语言培训</option></select></label>
+          <label><span>方便联系时间</span><select name="time"><option>今天 18:00 前</option><option>工作日晚间</option><option>周末白天</option><option>都可以</option></select></label>
+          <label class="full-field"><span>学习目标</span><textarea name="goal" placeholder="简单写下你希望解决的问题或达到的目标"></textarea></label>
+          <label class="consent-field"><input name="consent" type="checkbox" value="agreed" /><span>我同意 LinguaFlow 将以上信息用于课程咨询、试听安排和后续学习服务联系。</span></label>
+          <button class="primary-button form-button" type="submit"><i data-lucide="send"></i><span>提交测评申请</span></button>
+          <p class="form-feedback" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="section compact-section">
+        <div class="section-heading">
+          <p class="eyebrow">Campuses</p>
+          <h2>服务方式</h2>
+        </div>
+        <div class="campus-grid">
+          <article><i data-lucide="map-pin"></i><h2>上海学习中心</h2><p>适合到校咨询、成人晚班与周末精品小班。</p><span class="badge">预约到访</span></article>
+          <article><i data-lucide="map-pin"></i><h2>北京学习中心</h2><p>覆盖青少启蒙、小语种和企业语言培训咨询。</p><span class="badge">预约到访</span></article>
+          <article><i data-lucide="headphones"></i><h2>在线课堂</h2><p>支持跨城市小班直播、作业点评和阶段反馈。</p><span class="badge">全国可约</span></article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="feature-band">
+          <div class="feature-media"><img src="assets/brand-campus.jpg" alt="LinguaFlow 校区接待与学习空间" loading="lazy" /></div>
+          <div class="feature-copy">
+            <p class="eyebrow">What happens next</p>
+            <h2>提交后会发生什么</h2>
+            <ul class="check-list">
+              <li>顾问确认你的基础、目标和可上课时间。</li>
+              <li>根据测评结果推荐课程路径、班型和试听安排。</li>
+              <li>试听前说明课程节奏、反馈方式和后续学习建议。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div><strong>LinguaFlow 国际语言中心</strong><p>预约测评 · 校区咨询 · 在线课堂</p></div><nav aria-label="页脚导航"><a href="courses.html">课程</a><a href="news.html">指南</a><a href="privacy.html">隐私</a></nav></footer>
+  </body>
+</html>
